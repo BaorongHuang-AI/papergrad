@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# student data / batch outputs — NEVER commit
+work*/
+reports*/
+userinfo/
+scans*/
+*.pdf
+
+# python
+__pycache__/
+*.pyc
+.venv/
